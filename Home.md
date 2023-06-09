@@ -1,1 +1,1 @@
-Welcome to the paytrail-for-adobe-commerce wiki!
+Welcome to the Paytrail for Adobe Commerce repository!
