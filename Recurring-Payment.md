@@ -3,3 +3,15 @@ Paytrail Recurring payment offers merchants the ability to create and sell a pro
 
 # How recurring payment system works
 Recurring payment works off of a product attribute "Recurring Payment Schedule". When a product contains a schedule attribute the following will happen with the product: Only logged in customers are able to buy the product, the product can only be bought via a credit card token stored to Magento, an automatic cronjob will create a new order for the customer based on the product 7 days before the next schedule date is reached. The calculation starts from the date of the initial order, customer receives an email warning of the upcoming order. When the schedule date is reached, recurring payment will automatically pay the order using a Merchant Initiated Transaction (MIT).
+
+## Creating recurring payment profiles
+To give Merchants better control over the recurring payment system they can create and update the available schedules for the recurring payment provided by the module. To start with the module provides Weekly and Monthly -schedules as default schedules.
+* To modify or add new schedules log into admin, navigate to "Sales" → "Subscriptions" → "Profiles".
+* You can edit the profiles by using the link to the right side of the grid to edit an existing profile "View". By clicking the "Add New Profile" button you can create a completely new schedule. (Image 1)
+* All schedules have four different attributes. A name, description, interval and unit. (image 2)
+> 1. Name - is used to distinguish schedules when selecting one on product edit pages (*required*)
+> 2. Description - is an informative field that is visible to admin users only when viewing a schedule.
+> 3. Schedule triggered every X - Interval field, this field works together with unit field to give you the ability to tailor schedules suitable for your shop.
+> 4. Schedule time measured in - is a measure parameter field, this field is a dropdown where you can choose every what time interval schedule should be measured
+
+For example if you want a a payment to occur ever two weeks. You would set the "Schedule triggered every X" field to 2 and the "Schedule time measured in" field to "weeks". Remember to use Integer numbers and the highest unit of time you can. Especially when using months to avoid payments skipping over a month or being billed multiple times in a month.
