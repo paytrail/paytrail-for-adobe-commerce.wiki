@@ -1,0 +1,5 @@
+# Overview
+Paytrail Recurring payment offers merchants the ability to create and sell a products as a service in Magento. By assigning a recurring payment schedule to any existing Magento product you'll convert it to a recurring payment product which only logged in customers may purchase. Any order that contains one of these products will be recreated and billed automatically with the same product in it while products without recurring schedule are removed.
+
+# How recurring payment system works
+Recurring payment works off of a product attribute "Recurring Payment Schedule". When a product contains a schedule attribute the following will happen with the product: Only logged in customers are able to buy the product, the product can only be bought via a credit card token stored to Magento, an automatic cronjob will create a new order for the customer based on the product 7 days before the next schedule date is reached. The calculation starts from the date of the initial order, customer receives an email warning of the upcoming order. When the schedule date is reached, recurring payment will automatically pay the order using a Merchant Initiated Transaction (MIT).
