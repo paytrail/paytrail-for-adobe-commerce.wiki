@@ -15,3 +15,8 @@ To give Merchants better control over the recurring payment system they can crea
 > 4. Schedule time measured in - is a measure parameter field, this field is a dropdown where you can choose every what time interval schedule should be measured
 
 For example if you want a a payment to occur ever two weeks. You would set the "Schedule triggered every X" field to 2 and the "Schedule time measured in" field to "weeks". Remember to use Integer numbers and the highest unit of time you can. Especially when using months to avoid payments skipping over a month or being billed multiple times in a month.
+Note: Over time monthly payments made on 29th, 30th or 31st will drift to 28th date as their payment date. Due to the number of days in each month.
+
+***
+
+***
