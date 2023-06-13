@@ -22,3 +22,15 @@ Note: Over time monthly payments made on 29th, 30th or 31st will drift to 28th d
 
 ## Saving a profile to a product
 To add a Schedule to a given product. Navigate to Admin → Catalog → Products and select the product you wish to edit. On the edit page locate the "Recurring payment schedule" attribute and select a profile from the drop down. Once you have selected a profile save the product. The product is now a recurring payment product.
+
+## Automatic renewal of the order
+Every order with recurring payment products starts it's renewal 7 days before the next order billing date. At that time a background operation will create an order into pending payment status and send an email notification to the end user about the upcoming order. On the day of the renewal an automatic operation will trigger the payment on the user's card.
+
+# Managing Recurring Payments from Magento admin
+## Cancelling a payment
+* Navigate to Magento Admin → Sales → Subscriptions → Payments.
+* Use the attached tools on the page to find a subscription you wish to cancel  (image 3)
+* then click select link on the right of that subscription "Select".
+* Click "View"
+* On the new page at the top of the page click "Stop Schedule" and "Ok" to confirm it. (image 4)
+* Subscription should now be cancelled
