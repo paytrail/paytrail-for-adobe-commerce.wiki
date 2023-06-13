@@ -45,6 +45,18 @@ When a recurring order is made the prices of the products inside the Recurring O
 * Customer orders a product for 8 €/month on 15:th of August.
 * On 22:nd of August the price of the product is changed to 10 €/month
 * on 8th of September A new order is created in a "Pending" status. 
-> Result:
-* Product costs 10 € in the next order.
+> Result: Product costs 10 € in the next order.
 
+### Cart price rule discount example
+* There is an active cart price rule in Magento for 22:nd of August to 30th of August.
+* Customer orders a product for 8 €/month and receives a 2 € discount, paying 6 € in the end.
+* On 15th of September when the order is being remade. The cart price discount is automatically removed  from the order
+> Result: Product costs 8 € in the next order
+
+# Managing Recurring Payments from customer view
+Recurring Payment system gives customer the ability control their own subscriptions through Magento's customer pages feature. To do so a customer must log in and navigate to their own pages in Magento under customer/account/ page. Once logged in there is a new field in the customer side menu called "My Subscriptions". Clicking on the menu opens a list of subscriptions the customer has both active and inactive. To the right side of each row is a dropdown from which the customer is able to:
+* view the last order of the subscription.
+* stop subscription.
+* change, delete credit card assigned to subscription or add new credit card and assign it to subscription.
+
+![image_5](https://github.com/paytrail/paytrail-for-adobe-commerce/assets/85225665/028ec770-3f39-4db1-81bd-323e06caaa19)
