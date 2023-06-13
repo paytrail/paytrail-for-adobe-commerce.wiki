@@ -20,3 +20,5 @@ Note: Over time monthly payments made on 29th, 30th or 31st will drift to 28th d
 ![image_1](https://github.com/paytrail/paytrail-for-adobe-commerce/assets/85225665/4855ef42-dd7d-4a2d-8c4d-b27b23d452a0)
 ![image_2](https://github.com/paytrail/paytrail-for-adobe-commerce/assets/85225665/5238e701-5c4f-4f4f-93c7-9cbb6ac5b83f)
 
+## Saving a profile to a product
+To add a Schedule to a given product. Navigate to Admin → Catalog → Products and select the product you wish to edit. On the edit page locate the "Recurring payment schedule" attribute and select a profile from the drop down. Once you have selected a profile save the product. The product is now a recurring payment product.
