@@ -45,6 +45,6 @@ When a recurring order is made the prices of the products inside the Recurring O
 * Customer orders a product for 8 €/month on 15:th of August.
 * On 22:nd of August the price of the product is changed to 10 €/month
 * on 8th of September A new order is created in a "Pending" status. 
-Result:
+> Result:
 * Product costs 10 € in the next order.
 
