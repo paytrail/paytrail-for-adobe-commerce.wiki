@@ -34,3 +34,8 @@ Every order with recurring payment products starts it's renewal 7 days before th
 * Click "View"
 * On the new page at the top of the page click "Stop Schedule" and "Ok" to confirm it. (image 4)
 * Subscription should now be cancelled
+
+![image_3](https://github.com/paytrail/paytrail-for-adobe-commerce/assets/85225665/52f2318c-2f7c-4740-b7b5-57152ea4dbc8)
+![image_4](https://github.com/paytrail/paytrail-for-adobe-commerce/assets/85225665/88db21ec-2bb4-49bd-83e0-fb80a53576cf)
+
+
