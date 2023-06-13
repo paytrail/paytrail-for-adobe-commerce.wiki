@@ -38,4 +38,13 @@ Every order with recurring payment products starts it's renewal 7 days before th
 ![image_3](https://github.com/paytrail/paytrail-for-adobe-commerce/assets/85225665/52f2318c-2f7c-4740-b7b5-57152ea4dbc8)
 ![image_4](https://github.com/paytrail/paytrail-for-adobe-commerce/assets/85225665/88db21ec-2bb4-49bd-83e0-fb80a53576cf)
 
+## Product price updates
+When a recurring order is made the prices of the products inside the Recurring Order are going to be updated to prices that are valid at the moment of the order's creation. This means all prices for the order are updated regardless of the source. All of the price updates are silent, meaning Customer does not receive any warning messages about the updated product price.
+
+### Regular price change example
+* Customer orders a product for 8 €/month on 15:th of August.
+* On 22:nd of August the price of the product is changed to 10 €/month
+* on 8th of September A new order is created in a "Pending" status. 
+Result:
+* Product costs 10 € in the next order.
 
